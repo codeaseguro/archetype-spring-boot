@@ -1,10 +1,37 @@
 # archetype-spring-boot
 
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.codeaseguro/archetype-spring-boot?label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.codeaseguro/archetype-spring-boot)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+
 Maven **Archetype** para generar rápidamente proyectos Spring Boot de **APIs REST**
 con persistencia (**JPA/ORM**) y **seguridad (JWT)** ya configuradas.
 
 Al generar un proyecto obtienes un esqueleto minimalista pero funcional (compila y
 corre), listo para reemplazar el recurso de ejemplo por tu dominio real.
+
+## 📦 Publicado en Maven Central
+
+Este archetype está disponible en **Maven Central**, así que **no necesitás clonar
+este repositorio** para usarlo. Con Maven instalado, generá un proyecto nuevo con un
+solo comando:
+
+```bash
+mvn archetype:generate \
+  -DarchetypeGroupId=io.github.codeaseguro \
+  -DarchetypeArtifactId=archetype-spring-boot \
+  -DarchetypeVersion=1.0.0
+```
+
+Coordenadas:
+
+| | |
+|---|---|
+| `archetypeGroupId` | `io.github.codeaseguro` |
+| `archetypeArtifactId` | `archetype-spring-boot` |
+| `archetypeVersion` | `1.0.0` |
+
+> Clonar este repo solo hace falta si querés **modificar el archetype** en sí (ver la
+> sección "Instalar el archetype en tu repositorio local" más abajo).
 
 ## ¿Qué genera?
 
