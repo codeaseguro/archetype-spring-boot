@@ -1,0 +1,33 @@
+spring:
+  application:
+    name: archetype-spring-boot
+
+  # Base de datos en memoria (H2). Reemplazar por PostgreSQL/MySQL en producción.
+  datasource:
+    url: jdbc:h2:mem:archetype;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update      # 'validate' o migraciones (Flyway/Liquibase) en producción
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  h2:
+    console:
+      enabled: true         # http://localhost:8080/h2-console (solo desarrollo)
+      path: /h2-console
+
+server:
+  port: 8080
+
+# Configuración de JWT. En producción tomar el secreto de una variable de entorno
+# o de un gestor de secretos, nunca del código fuente.
+app:
+  jwt:
+    secret: ${JWT_SECRET:cambia-este-secreto-por-uno-largo-y-aleatorio-de-al-menos-32-bytes}
+    expiration-minutes: 60
